@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Every millimetre matters | Boyar's Grooming Room, Waltham Cross</title>
+  <meta name="description" content="Try every clipper guard and beard length on one face, from a skin fade to a No. 4 and from clean shave to a full beard. Then book the look at Boyar's, 264 High Street, Waltham Cross.">
+  <!-- Demo preview: keep out of search until the real site launches on its own domain -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0E0D0C">
+  <link rel="canonical" href="https://boyars.laaradigital.co.uk/every-millimetre/">
+
+  <link rel="icon" href="../assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+
+  <link rel="preload" href="../assets/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/look.css">
+
+  <script>
+    /* Motion is opt-in: content is hidden for reveal only when JS runs and the visitor
+       has not asked for reduced motion. If the animation scripts fail, show everything. */
+    (function (d) {
+      var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+      d.documentElement.classList.add("js");
+      if (!reduce) d.documentElement.classList.add("motion");
+      setTimeout(function () { if (!window.__boyarsMotion) d.documentElement.classList.remove("motion"); }, 3000);
+    })(document);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ Header (same as the homepage, links point back to it) ============ -->
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="../" aria-label="Boyar's Grooming Room, home">
+        <img src="../assets/logo/boyars-wordmark-cream.svg" width="188" height="45" alt="Boyar's Grooming Room">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="../#services">Services &amp; Prices</a></li>
+          <li><a href="../#ritual">The Ritual</a></li>
+          <li><a href="../#story">Our Story</a></li>
+          <li><a href="../#visit">Visit</a></li>
+        </ul>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--brass btn--sm" href="../#book" data-book>Book</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span class="menu-toggle__bars" aria-hidden="true"></span><span class="sr-only">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-menu hidden>
+    <nav aria-label="Mobile">
+      <ul>
+        <li><a href="../#services">Services &amp; Prices</a></li>
+        <li><a href="../#ritual">The Ritual</a></li>
+        <li><a href="../#story">Our Story</a></li>
+        <li><a href="../#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="mobile-menu__ctas">
+        <a class="btn btn--brass" href="../#book" data-book>Book a chair</a>
+        <a class="btn btn--ghost" href="tel:+441992676393">Call</a>
+      </div>
+      <p class="mobile-menu__meta">264 High Street, Waltham Cross EN8 7EA<br><a href="tel:+441992676393">01992 676393</a></p>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ The look explorer ============ -->
+    <section class="look" aria-labelledby="look-title">
+      <div class="container look__grid">
+        <header class="look__intro">
+          <p class="eyebrow" data-rise style="--i:0">Every millimetre matters</p>
+          <h1 class="look__title" id="look-title" data-rise style="--i:1">Pick your <em>length.</em></h1>
+          <p class="look__lede" data-rise style="--i:2">Set the sides and the beard, then book the look. Drag the brass dots on the photo, or use the sliders.</p>
+        </header>
+
+        <div class="look__stagecol">
+          <div class="stage-wrap" data-stage-wrap>
+            <div class="stage" data-stage>
+              <div class="stage__move" data-move>
+                <div class="stage__subject" data-subject>
+                  <img class="stage__base" src="../assets/look/three-quarter/960/master.webp" width="960" height="1200"
+                       alt="Illustrative model with a skin fade and a clean shave" fetchpriority="high" decoding="async" draggable="false" data-base>
+                </div>
+              </div>
+              <div class="stage__compare" data-compare aria-hidden="true">
+                <div class="stage__compare-stack" data-compare-stack></div>
+                <p class="stage__tag" data-compare-tag>Previous look</p>
+              </div>
+              <div class="stage__light" data-light aria-hidden="true"></div>
+              <div class="stage__vignette" aria-hidden="true"></div>
+              <div class="stage__dark" data-dark aria-hidden="true"></div>
+
+              <span class="handle handle--hair" data-handle="hair" aria-hidden="true" data-needs-js>
+                <span class="handle__scale" data-handle-scale></span>
+                <span class="handle__dot"></span>
+                <span class="handle__label" data-handle-label>Sides</span>
+              </span>
+              <span class="handle handle--beard" data-handle="beard" aria-hidden="true" data-needs-js>
+                <span class="handle__scale" data-handle-scale></span>
+                <span class="handle__dot"></span>
+                <span class="handle__label" data-handle-label>Beard</span>
+              </span>
+
+              <button class="stage__compare-btn" type="button" data-compare-btn aria-disabled="true" data-needs-js>
+                <span class="stage__compare-icon" aria-hidden="true"></span><span data-compare-text>Hold to compare</span>
+              </button>
+              <p class="stage__chip">Illustrative model, made with AI. Not a customer.</p>
+              <p class="stage__hint" data-hint aria-hidden="true">Press and hold the photo to look closer</p>
+            </div>
+            <div class="loupe" data-loupe aria-hidden="true" hidden><div class="loupe__inner" data-loupe-inner></div></div>
+          </div>
+        </div>
+
+        <div class="look__panel" data-needs-js data-rise style="--i:3">
+          <div class="readouts" data-readouts>
+            <button class="readout" type="button" id="tab-hair" data-readout="hair" aria-controls="ctl-hair">
+              <span class="readout__label">Hair<span class="readout__more"> · sides &amp; back</span></span>
+              <span class="readout__big" data-big="hair">0<small>mm</small></span>
+              <span class="readout__sub" data-sub="hair">Skin fade</span>
+            </button>
+            <button class="readout" type="button" id="tab-beard" data-readout="beard" aria-controls="ctl-beard">
+              <span class="readout__label">Beard</span>
+              <span class="readout__big" data-big="beard">0<small>mm</small></span>
+              <span class="readout__sub" data-sub="beard">Clean shave</span>
+            </button>
+          </div>
+
+          <div class="ctl" id="ctl-hair" data-ctl="hair" aria-labelledby="tab-hair">
+            <p class="ctl__legend" aria-hidden="true">Hair</p>
+            <div class="rail"><input type="range" min="0" max="5" step="1" value="0" data-range="hair" aria-label="Hair length on the sides and back"></div>
+            <div class="notches" data-notches="hair"></div>
+          </div>
+          <div class="ctl" id="ctl-beard" data-ctl="beard" aria-labelledby="tab-beard">
+            <p class="ctl__legend" aria-hidden="true">Beard</p>
+            <div class="rail"><input type="range" min="0" max="5" step="1" value="0" data-range="beard" aria-label="Beard length"></div>
+            <div class="notches" data-notches="beard"></div>
+          </div>
+
+          <div class="looks" role="group" aria-labelledby="looks-label">
+            <p class="looks__label" id="looks-label">Or start from a look</p>
+            <div class="looks__row" data-looks></div>
+          </div>
+
+          <p class="look__summary" data-look-summary aria-live="polite">Skin fade · clean shave</p>
+          <div class="look__actions">
+            <a class="btn btn--brass" href="../#book" data-book data-look-book data-service="skin-fade">Book this look</a>
+            <button class="btn btn--ghost" type="button" data-reset>Reset</button>
+          </div>
+        </div>
+
+        <noscript><p class="look__noscript">The length explorer needs JavaScript. The guard guide below lists every size.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============ Guard guide (also the no-JS fallback) ============ -->
+    <section class="guide section section--cream" aria-labelledby="guide-title">
+      <div class="container guide__grid">
+        <header class="guide__head">
+          <p class="eyebrow eyebrow--deep">Know your numbers</p>
+          <h2 class="h2" id="guide-title">What the numbers mean.</h2>
+          <p class="guide__lede">A clipper guard is numbered by how much hair it leaves. Tell your barber the number for the sides and the length for the beard, and you'll get the same result every time.</p>
+        </header>
+        <div class="guide__tables">
+          <table class="guide__table">
+            <caption>Hair: sides and back</caption>
+            <thead><tr><th scope="col">Ask for</th><th scope="col">Leaves</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Skin fade</th><td>0 mm at the bottom, blended up</td></tr>
+              <tr><th scope="row">No. 0.5 guard</th><td>1.5 mm</td></tr>
+              <tr><th scope="row">No. 1 guard</th><td>3 mm</td></tr>
+              <tr><th scope="row">No. 2 guard</th><td>6 mm</td></tr>
+              <tr><th scope="row">No. 3 guard</th><td>10 mm</td></tr>
+              <tr><th scope="row">No. 4 guard</th><td>13 mm</td></tr>
+            </tbody>
+          </table>
+          <table class="guide__table">
+            <caption>Beard</caption>
+            <thead><tr><th scope="col">Ask for</th><th scope="col">Leaves</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Clean shave</th><td>0 mm</td></tr>
+              <tr><th scope="row">Beard shadow</th><td>1 mm</td></tr>
+              <tr><th scope="row">Short stubble</th><td>3 mm</td></tr>
+              <tr><th scope="row">Heavy stubble</th><td>5 mm</td></tr>
+              <tr><th scope="row">Short beard</th><td>10 mm</td></tr>
+              <tr><th scope="row">Full beard</th><td>20 mm</td></tr>
+            </tbody>
+          </table>
+          <p class="demo-note"><span class="chip">Demo</span> Guard sizes follow the common Wahl set. Boyar's to confirm the clippers they use. The model above is an illustration made with AI, not a customer.</p>
+          <a class="btn btn--onyx" href="../#book" data-book>Book a cut</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <img class="site-footer__crest" src="../assets/logo/boyars-heritage-cream.svg" width="220" height="150" alt="Boyar's Grooming Room crest" loading="lazy">
+      <div class="site-footer__cols">
+        <div>
+          <p class="label">Find us</p>
+          <p>264 High Street<br>Waltham Cross EN8 7EA<br><a href="tel:+441992676393">01992 676393</a></p>
+        </div>
+        <div>
+          <p class="label">Hours</p>
+          <p>Mon–Thu 9:00–19:15<br>Fri–Sat 8:30–19:15<br>Sun 9:30–17:30</p>
+        </div>
+        <div>
+          <p class="label">Follow</p>
+          <p><a href="https://www.instagram.com/boyars_grooming_room" rel="noopener" target="_blank">Instagram</a><br>
+             <a href="https://www.facebook.com/p/Boyars-Grooming-Room-Hair-Salon-100063747272559" rel="noopener" target="_blank">Facebook</a><br>
+             <a href="https://share.google/vCIi0INrOeKB0ZXTa" rel="noopener" target="_blank">Google reviews</a></p>
+        </div>
+      </div>
+      <div class="site-footer__base">
+        <p>© 2026 Boyar's Grooming Room · <a href="#" data-soon>Privacy</a> · <a href="#" data-soon>Cookies</a> · <a href="#" data-soon>Booking terms</a></p>
+        <p class="site-footer__credit">Design preview by <a href="https://laaradigital.co.uk" rel="noopener" target="_blank">LAARA</a>. Not yet live.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Phones: sticky bar with the current look and the booking button -->
+  <div class="lookbar" data-lookbar data-needs-js>
+    <p class="lookbar__look"><span class="lookbar__label">Your look</span><span data-lookbar-text>Skin fade · clean shave</span></p>
+    <a class="btn btn--brass" href="../#book" data-book data-look-book data-service="skin-fade">Book this look</a>
+  </div>
+
+  <!-- ============ Booking sheet (clickable demo; nothing is sent). Same markup as the homepage. ============ -->
+  <dialog class="sheet" data-sheet aria-labelledby="sheet-title">
+    <div class="sheet__panel">
+      <header class="sheet__head">
+        <button class="sheet__back" type="button" data-sheet-back hidden><span aria-hidden="true">←</span><span class="sr-only">Back</span></button>
+        <div class="sheet__titles">
+          <p class="sheet__title" id="sheet-title">Book at Boyar's</p>
+          <p class="sheet__sub"><span class="chip chip--dark">Demo</span> Nothing is sent and no booking is made</p>
+        </div>
+        <button class="sheet__close" type="button" data-sheet-close><span aria-hidden="true">✕</span><span class="sr-only">Close booking</span></button>
+      </header>
+      <ol class="sheet__progress" aria-label="Booking steps">
+        <li data-progress="1">Service</li>
+        <li data-progress="2">Barber &amp; time</li>
+        <li data-progress="3">Details</li>
+      </ol>
+
+      <div class="sheet__body" data-sheet-body>
+        <!-- Step 1: service -->
+        <section class="step" data-step-panel="1" aria-labelledby="s1-title">
+          <h2 class="step__title" id="s1-title">What are you booking?</h2>
+          <div class="options" role="radiogroup" aria-labelledby="s1-title" data-services></div>
+          <button class="more" type="button" data-more-services aria-expanded="false">All services</button>
+          <div class="options options--more" data-services-more hidden></div>
+        </section>
+
+        <!-- Step 2: barber and time -->
+        <section class="step" data-step-panel="2" aria-labelledby="s2-title" hidden>
+          <h2 class="step__title" id="s2-title">Barber &amp; time</h2>
+          <div class="barbers" role="radiogroup" aria-label="Barber" data-barbers></div>
+          <div class="dates" role="radiogroup" aria-label="Day" data-dates></div>
+          <div class="times" data-times aria-live="polite"></div>
+        </section>
+
+        <!-- Step 3: details -->
+        <section class="step" data-step-panel="3" aria-labelledby="s3-title" hidden>
+          <h2 class="step__title" id="s3-title">Your details</h2>
+          <div class="summary" data-summary></div>
+          <form class="form" data-form novalidate>
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+              <p class="field__error" data-error-for="name" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-tel">Mobile</label>
+              <input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required placeholder="07…">
+              <p class="field__hint">For your confirmation and a reminder text.</p>
+              <p class="field__error" data-error-for="tel" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email <span class="optional">(optional)</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email">
+              <p class="field__error" data-error-for="email" hidden></p>
+            </div>
+            <fieldset class="extras">
+              <legend>Add an extra <span class="optional">(optional)</span></legend>
+              <div class="extras__chips" data-extras></div>
+            </fieldset>
+            <label class="check"><input type="checkbox" name="quiet"> <span>Quiet appointment <span class="optional">(calmer chair, no small talk)</span></span></label>
+            <label class="check"><input type="checkbox" name="marketing"> <span>Send me the odd offer by text or email</span></label>
+            <button class="btn btn--brass btn--block" type="submit" data-confirm>Confirm booking</button>
+            <p class="form__legal">By booking you agree to our <a href="#" data-soon>booking terms</a>. See how we use your details in our <a href="#" data-soon>privacy notice</a>.</p>
+          </form>
+        </section>
+
+        <!-- Done -->
+        <section class="step step--done" data-step-panel="4" aria-labelledby="s4-title" hidden tabindex="-1">
+          <img class="done__seal" src="../assets/logo/boyars-seal-brass.svg" width="120" height="120" alt="">
+          <h2 class="step__title" id="s4-title">You're booked.</h2>
+          <p class="done__timer" data-timer></p>
+          <div class="summary" data-done-summary></div>
+          <div class="done__actions">
+            <button class="btn btn--brass" type="button" data-ics>Add to calendar</button>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Boyar%27s+Grooming+Room%2C+264+High+St%2C+Waltham+Cross+EN8+7EA" rel="noopener" target="_blank">Directions</a>
+          </div>
+          <p class="done__note"><span class="chip chip--dark">Demo</span> In the live system you'd get a confirmation now, a reminder text the day before and a link to change or cancel.</p>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+
+  <script src="../assets/js/booking.js" defer></script>
+  <script src="../assets/js/look.js" defer></script>
+</body>
+</html>

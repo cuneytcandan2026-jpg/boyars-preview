@@ -1,0 +1,3 @@
+# Design preview only. The live site will launch on Boyar's own domain.
+User-agent: *
+Disallow: /
