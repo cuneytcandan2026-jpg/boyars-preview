@@ -627,7 +627,6 @@ html.menu-open { overflow: hidden; }
 }
 .lookband__look:focus-visible .frame::after { opacity: 0.9; }
 .lookband__look:focus-visible .lookband__name { color: var(--brass); }
-.lookband__note { margin: 20px 0 0; font-size: 12px; color: var(--stone); }
 /* Phones and tablets: the three faces come straight after the heading, then the copy */
 @media (max-width: 899px) {
   .lookband__grid { gap: 0; }
